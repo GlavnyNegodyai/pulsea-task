@@ -96,7 +96,7 @@ const INITIAL_GUESTS = [
   },
 ];
 
-export const usePlansStore = create<PlansStore>((set, get) => ({
+export const usePlansStore = create<PlansStore>((_set, get) => ({
   plans: INITIAL_PLANS,
 
   getPlanById: (id: number) => get().plans.find((plan) => plan.id === id),
