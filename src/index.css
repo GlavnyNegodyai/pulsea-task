@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+body {
+  background-color: rgb(237, 237, 237);
+  color: #131d2c;
+  font-family: "Helvetica Neue", "Roboto", "Arial", sans-serif;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
